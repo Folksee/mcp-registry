@@ -1,0 +1,16 @@
+name: folksee
+type: remote
+meta:
+  category: communication
+  tags:
+    - communication
+    - video
+    - gifts
+    - remote
+about:
+  title: Folksee
+  description: Plan a group video gift. Get facts about Folksee, ideas for what to say in a video message, questions to ask the group, and a link to start a reel.
+  icon: https://mcp.folksee.com/icon-256.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.folksee.com/mcp
